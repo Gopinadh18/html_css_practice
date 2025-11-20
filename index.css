@@ -1,0 +1,174 @@
+*{
+    content:border-box;
+    margin:0px;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background-color: aliceblue;
+
+}
+.nav-container{
+    background-color:black;
+    box-shadow: 0 0 20px rgb(121, 118, 118);
+    height:15vh;
+    width:100vw;
+    background-size:cover;
+    display: flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-around;
+    color:white;
+    font-family:Roboto;
+}
+
+.bannder-section {
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.IXj0Qe_OvvEnRlk7s7ESXAHaEZ?pid=Api&P=0&h=180");
+    background-size:cover;
+    height:70vh;
+    width:100vw;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-between;
+    padding:30px;
+    box-sizing:border-box;
+}
+
+.paragraph-container{
+    display:flex;
+    justify-content:space-between;
+    flex-direction:row;
+    width:100%;
+}
+.paragraph{
+    background-color:black;
+    color:white;
+    font-family:Robto;
+}
+.paragraph1{
+    color:white;
+    font-family:Roboto;
+}
+.heading1{
+    background-color:black;
+    color:white;
+    margin:50px;
+}
+.about-section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    margin:100px;
+    width:900px;
+}
+.line-paragraph{
+    padding-top:20px;
+}
+.style-container {
+    background-color: rgb(236, 241, 246);
+    border-left: 10px solid antiquewhite;  
+    padding: 20px;        
+    margin-top: 20px;     
+    box-sizing: border-box;
+    width:900px;
+    height:100px;
+    border-top-left-radius:10px;    
+    border-bottom-left-radius:10px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+}
+.image-container{
+    padding: 20px;        
+    margin-top: 20px;     
+    box-sizing: border-box;   
+    border-top-left-radius:10px;    
+    border-bottom-left-radius:10px;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+.image-middle{
+    margin-bottom:20px;
+}
+.image-paragraph{
+    margin-bottom:10px;
+}
+.menu-heading{
+    background-color:Black;
+    color:white;
+    margin-bottom:20px;
+}
+.card{
+    box-shadow:0 0 6px Black;
+    background-color:white;
+    width:900px;
+    margin-bottom:20px;
+    height:60vh;
+    box-sizing:border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:space-around;
+}
+.card1{
+    width:900px;
+    display: flex;
+    box-sizing:border-box;
+    margin-bottom:0px;
+    flex-direction:row;
+    justify-content:space-around;
+    box-shadow:0 0 6px Black;
+}
+.cofiee-image{
+    margin-bottom:10px;
+}
+.heading-where{
+    background-color:black;
+    color:white;
+}
+.map-img-container{
+    display:flex;
+    flex-direction:column;
+    width:900px;
+    gap:20px;
+}
+.input-container{
+    display:flex;
+    flex-direction:column;
+}
+.input{
+    width:900px;
+    padding:10px;
+    margin:10px;
+}
+.button{
+    background-color:black;
+    color:white;
+    padding:10px;
+    width:200px;
+    margin-left:10px;
+}
+.power-paragraph{
+    margin:50px;
+}
+.heading-where{
+    margin:50px;
+}
+.headin-button-card{
+    box-shadow:0 10px 10px black;
+    padding:10px;
+    background-color:white;
+    width:900px;
+    box-sizing:border-box;
+    margin-bottom:0px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
